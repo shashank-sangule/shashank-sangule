@@ -59,6 +59,6 @@ Flutter + Supabase products.
 
 ## Contact
 
-- Website: DivWeavers
+- Website: [DivWeavers](https://www.divweavers.com/)
 - Email: support@divweavers.com
 - LinkedIn: Shashank Sangule
