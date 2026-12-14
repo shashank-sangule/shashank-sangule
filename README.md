@@ -1,64 +1,33 @@
 # Shashank Sangule
 
-### Flutter & Supabase Developer building production-ready mobile applications
+**Founder & Lead Developer at [DivWeavers](https://www.divweavers.com/)** — independent mobile and full-stack software engineering practice for startups, product teams, and partner agencies.
 
-I’m the founder of **DivWeavers**, where I help startups and product teams
-build, stabilize, secure, and launch Flutter applications backed by Supabase.
+## What I Work On
 
-## What I work on
+- **Mobile Applications (Flutter & React Native):** End-to-end Android and iOS application engineering with Flutter, Dart, Riverpod, React Native, Expo, TypeScript, and release preparation ([Mobile Development](https://www.divweavers.com/services/mobile-development)).
+- **Mobile Codebase Rescue & Maintenance:** Auditing inherited repositories, stabilizing SDK upgrades (Gradle, AGP, JDK, CocoaPods, React Native New Architecture, and Expo CNG), and resolving blocked builds ([App Rescue](https://www.divweavers.com/services/app-rescue)).
+- **White-Label Agency Engineering:** Dedicated Figma-to-mobile implementation and senior overflow capacity working directly inside partner GitHub, Linear, or Jira workflows ([Agency Partners](https://www.divweavers.com/agency-partners)).
+- **Backend & Practical AI Integration:** Supabase, PostgreSQL Row-Level Security, Next.js, Edge Functions, and schema-validated AI workflows with deterministic fallbacks ([AI Integration](https://www.divweavers.com/services/ai-integration)).
 
-- Flutter and Dart mobile development
-- Supabase Auth, PostgreSQL, RLS and Storage
-- Existing app debugging and production rescue
-- AI, OCR and third-party API integrations
-- Application launch and release readiness
-- Secure multi-tenant backend architecture
+## Case Studies
 
-## Selected Work
+- **[SettleTab](https://www.divweavers.com/work/settletab)** *(Live on Google Play for Android)* — Flutter, Dart, Riverpod, and Supabase bill-splitting app combining AI/OCR-assisted receipt parsing with editable review, deterministic cent-rounding calculations, and manual entry fallback.
+- **[Tare](https://www.divweavers.com/work/tare)** *(Listed on Google Play for Android)* — React Native, Expo, TypeScript, and Supabase habit reflection app that saves original check-ins first, proposes structured fields for user review, and records progress history with PostgreSQL RLS.
+- **[Cloudflare Distributed Workflow Architecture](https://www.divweavers.com/work/cloudflare-automation)** — Stateful Durable Objects, D1 SQL leases, R2 storage, and isolated Linux containers for fault-tolerant scheduled orchestration.
+- **[Real-Time AI Desktop Copilot](https://www.divweavers.com/work/realtime-ai-desktop)** — Dual-stream Rust WASAPI 16kHz PCM audio capture with ephemeral in-RAM processing and progressive SSE streaming.
 
-### SettleTab
-An AI-assisted receipt-splitting application built with Flutter and Supabase.
+## Technical Writing & Checklists
 
-Highlights:
-- AI receipt extraction with fallback processing
-- Supabase authentication and cloud storage
-- Itemized bill splitting
-- Account deletion and privacy-focused data handling
-- Android production release workflow
-
-### Tare
-An AI-powered habit intelligence application using React Native and Supabase.
-
-Highlights:
-- PostgreSQL row-level security
-- Supabase Edge Functions
-- AI-powered conversational check-ins
-- Predictive notifications and background jobs
-- RevenueCat subscriptions
-- Production preflight and release-safety architecture
-
-### Secure Supabase Architecture
-A practical reference project demonstrating:
-
-- Authentication
-- Row-level security
-- Storage policies
-- Multi-tenant data isolation
-- Edge Functions
-- Secure account deletion
-
-## Core Technologies
-
-Flutter · Dart · Supabase · PostgreSQL · React Native · TypeScript  
-Firebase · Next.js · Edge Functions · REST APIs · AI integrations
-
-## Currently
-
-Building DivWeavers and helping teams rescue, complete and launch
-Flutter + Supabase products.
+- [Flutter vs. React Native for Production Teams](https://www.divweavers.com/insights/flutter-vs-react-native-for-production-teams)
+- [Upgrading Legacy React Native Applications](https://www.divweavers.com/insights/upgrading-legacy-react-native-applications)
+- [Why Flutter Apps Stop Building After SDK Upgrades](https://www.divweavers.com/insights/why-flutter-apps-stop-building-after-sdk-upgrades)
+- [How to Prepare a Mobile Codebase for a Developer or Agency Handover](https://www.divweavers.com/insights/how-to-prepare-a-mobile-codebase-for-a-developer-or-agency-handover)
+- [React Native Production Release-Readiness Checklist](https://www.divweavers.com/insights/react-native-production-release-readiness-checklist)
 
 ## Contact
 
-- Website: [DivWeavers](https://www.divweavers.com/)
-- Email: support@divweavers.com
-- LinkedIn: Shashank Sangule
+- Website: [www.divweavers.com](https://www.divweavers.com/?utm_source=github&utm_medium=profile&utm_campaign=phase15_github_readme&utm_content=contact_link)
+- Direct Inquiry: [www.divweavers.com/contact](https://www.divweavers.com/contact?utm_source=github&utm_medium=profile&utm_campaign=phase15_github_readme&utm_content=contact_link)
+- Project Inquiries: `hello@divweavers.com`
+- App Support: `support@divweavers.com`
+- LinkedIn: [linkedin.com/in/shashanksangule](https://www.linkedin.com/in/shashanksangule)
