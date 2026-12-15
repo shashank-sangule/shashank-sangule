@@ -16,6 +16,10 @@
 - **[Cloudflare Distributed Workflow Architecture](https://www.divweavers.com/work/cloudflare-automation)** — Stateful Durable Objects, D1 SQL leases, R2 storage, and isolated Linux containers for fault-tolerant scheduled orchestration.
 - **[Real-Time AI Desktop Copilot](https://www.divweavers.com/work/realtime-ai-desktop)** — Dual-stream Rust WASAPI 16kHz PCM audio capture with ephemeral in-RAM processing and progressive SSE streaming.
 
+## Open Source Tooling
+
+- **[Mobile Handover Audit](https://github.com/shashank-sangule/mobile-handover-audit)** *(MIT License, Node.js >=22.0.0)* — Zero-dependency, strictly read-only CLI audit for Flutter, React Native, and Expo repositories checking engineering handover readiness, toolchain pinning, native config markers, and environment/keystore filename hygiene.
+
 ## Technical Writing & Checklists
 
 - [Flutter vs. React Native for Production Teams](https://www.divweavers.com/insights/flutter-vs-react-native-for-production-teams)
